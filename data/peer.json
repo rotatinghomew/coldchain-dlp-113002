@@ -1,0 +1,175 @@
+{
+  "facts": {
+    "orders": [
+      {
+        "order": "box-09",
+        "carrier": "east",
+        "revision": 2,
+        "fields": {
+          "stop": "hub-a",
+          "time": "12:30",
+          "contact": "虚构联系人甲",
+          "note": "临时改派"
+        }
+      },
+      {
+        "order": "box-10",
+        "carrier": "west",
+        "revision": 4,
+        "fields": {
+          "stop": "hub-b",
+          "time": "13:30",
+          "contact": "虚构联系人乙",
+          "note": "请回电核对"
+        }
+      }
+    ],
+    "documents": [
+      {
+        "doc": "doc-a",
+        "order": "box-09",
+        "source": "photo-a",
+        "revision": 1,
+        "type": "picture-envelope",
+        "payload": {
+          "pixels": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "labels": [
+            {
+              "x": 1,
+              "y": 0,
+              "name": "contact"
+            }
+          ],
+          "metadata": {
+            "operator": "岗员丙",
+            "comment": "仅内部"
+          }
+        }
+      },
+      {
+        "doc": "doc-b",
+        "order": "box-09",
+        "source": "temp-a",
+        "revision": 2,
+        "type": "curve",
+        "payload": {
+          "points": [
+            [
+              12,
+              6
+            ],
+            [
+              13,
+              3
+            ]
+          ],
+          "metadata": {
+            "serial": "tmp-711"
+          }
+        }
+      },
+      {
+        "doc": "doc-c",
+        "order": "box-10",
+        "source": "photo-a",
+        "revision": 1,
+        "type": "rendered",
+        "payload": {
+          "text": "套印交接备注",
+          "references": [
+            "photo-a:1"
+          ]
+        }
+      }
+    ],
+    "classifications": [
+      {
+        "attribute": "stop",
+        "label": "dispatch",
+        "authority": "planning",
+        "version": 1
+      },
+      {
+        "attribute": "time",
+        "label": "dispatch",
+        "authority": "planning",
+        "version": 1
+      },
+      {
+        "attribute": "contact",
+        "label": "internal",
+        "authority": "privacy",
+        "version": 1
+      },
+      {
+        "attribute": "note",
+        "label": "internal",
+        "authority": "privacy",
+        "version": 1
+      },
+      {
+        "attribute": "curve",
+        "label": "quality",
+        "authority": "supplier",
+        "version": 1
+      },
+      {
+        "attribute": "picture-envelope",
+        "label": "dispatch",
+        "authority": "planning",
+        "version": 1
+      }
+    ],
+    "purposes": [
+      {
+        "carrier": "east",
+        "orders": [
+          "box-09"
+        ],
+        "labels": [
+          "dispatch",
+          "quality"
+        ],
+        "can_read_picture": true
+      },
+      {
+        "carrier": "west",
+        "orders": [
+          "box-10"
+        ],
+        "labels": [
+          "dispatch"
+        ],
+        "can_read_picture": false
+      }
+    ]
+  },
+  "resources": {
+    "box-09-source": {
+      "revision": 1,
+      "body": "5Y6f5aeL5rip5o6n5paH5Lu2"
+    },
+    "box-10-source": {
+      "revision": 1,
+      "body": "5LuT5YaF5Y6f5Zu+"
+    }
+  },
+  "actions": [
+    "store-page",
+    "delete-page",
+    "dispatch-page",
+    "confirm-receipt"
+  ],
+  "delete_actions": [
+    "delete-page"
+  ]
+}

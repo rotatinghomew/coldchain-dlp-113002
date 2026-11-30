@@ -1,0 +1,38 @@
+[
+  {
+    "attribute": "stop",
+    "label": "dispatch",
+    "authority": "planning",
+    "version": 1
+  },
+  {
+    "attribute": "time",
+    "label": "dispatch",
+    "authority": "planning",
+    "version": 1
+  },
+  {
+    "attribute": "contact",
+    "label": "internal",
+    "authority": "privacy",
+    "version": 1
+  },
+  {
+    "attribute": "note",
+    "label": "internal",
+    "authority": "privacy",
+    "version": 1
+  },
+  {
+    "attribute": "curve",
+    "label": "quality",
+    "authority": "supplier",
+    "version": 1
+  },
+  {
+    "attribute": "picture-envelope",
+    "label": "internal",
+    "authority": "privacy",
+    "version": 2
+  }
+]
